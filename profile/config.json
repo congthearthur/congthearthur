@@ -1,0 +1,32 @@
+{
+  "username": "congthearthur",
+  "name": "ARTHUR",
+  "fullName": "Arthur Công-Thé",
+  "role": "Legal AI Engineering as a hobby",
+  "photo": { "path": "profile/avatar.jpg", "crop": { "left": 68, "top": 66, "width": 140, "height": 140 } },
+  "about": [
+    { "message": "building Lexvey: legal AI with answers you can check", "date": "Dec 2026" },
+    { "message": "making French and EU law searchable, text by text", "date": "Nov 2026" },
+    { "message": "shipped a Word add-in, timekeeping and invoicing", "date": "Nov 2026" },
+    { "message": "started Lexvey: legal AI engineering as a hobby", "date": "Oct 2026" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "siTypescript" }, { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Next.js", "icon": "siNextdotjs" }, { "name": "React", "icon": "siReact" },
+    { "name": "Tailwind", "icon": "siTailwindcss" }, { "name": "Hono", "icon": "siHono" },
+    { "name": "Supabase", "icon": "siSupabase" }, { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Redis", "icon": "siRedis" }, { "name": "BullMQ", "icon": "" },
+    { "name": "Electron", "icon": "siElectron" }, { "name": "Vitest", "icon": "siVitest" },
+    { "name": "Zod", "icon": "siZod" }, { "name": "Claude", "icon": "siClaude" },
+    { "name": "Actions", "icon": "siGithubactions" }, { "name": "Scalingo", "icon": "" }
+  ],
+  "projects": [
+    { "name": "Lexvey", "url": "https://github.com/congthearthur/Lexvey", "description": "Legal AI for French law: answers with citations you can check at the source.", "language": "TypeScript", "tags": ["legal", "RAG", "Next.js"] },
+    { "name": "Notara", "url": "https://github.com/congthearthur/notara", "description": "AI-powered research assistant, built on Open Notebook.", "language": "TypeScript", "tags": ["research", "AI"] },
+    { "name": "Ultron", "url": "https://github.com/congthearthur/OpenUltron", "description": "A voice AI assistant for your PC: neural-orb HUD, wake word, local fallback.", "language": "Python", "tags": ["voice", "local-first"] },
+    { "name": "Lexie", "url": "https://github.com/congthearthur/Lexie", "description": "Lexie, an AI partner for legal work.", "language": "TypeScript", "tags": ["agent", "legal"] }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/congthearthur", "icon": "siGithub" }
+  ]
+}
